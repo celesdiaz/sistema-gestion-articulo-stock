@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes" ?>
+<CodeBlocks_project_file>
+	<FileVersion major="1" minor="6" />
+	<Project>
+		<Option title="Proyecto TPI v1" />
+		<Option pch_mode="2" />
+		<Option compiler="gcc" />
+		<Build>
+			<Target title="Debug">
+				<Option output="bin/Debug/Proyecto TPI v1" prefix_auto="1" extension_auto="1" />
+				<Option object_output="obj/Debug/" />
+				<Option type="1" />
+				<Option compiler="gcc" />
+				<Compiler>
+					<Add option="-g" />
+				</Compiler>
+			</Target>
+			<Target title="Release">
+				<Option output="bin/Release/Proyecto TPI v1" prefix_auto="1" extension_auto="1" />
+				<Option object_output="obj/Release/" />
+				<Option type="1" />
+				<Option compiler="gcc" />
+				<Compiler>
+					<Add option="-O2" />
+				</Compiler>
+				<Linker>
+					<Add option="-s" />
+				</Linker>
+			</Target>
+		</Build>
+		<Compiler>
+			<Add option="-Wall" />
+			<Add option="-fexceptions" />
+		</Compiler>
+		<Unit filename="ArchivoClientes.cpp" />
+		<Unit filename="ArchivoClientes.h" />
+		<Unit filename="ArchivoDetalle.cpp" />
+		<Unit filename="ArchivoDetalleVentas.h" />
+		<Unit filename="ArchivoProductos.cpp" />
+		<Unit filename="ArchivoProductos.h" />
+		<Unit filename="ArchivoProveedores.cpp" />
+		<Unit filename="ArchivoProveedores.h" />
+		<Unit filename="ArchivoVendedores.cpp" />
+		<Unit filename="ArchivoVendedores.h" />
+		<Unit filename="ArchivoVentas.cpp" />
+		<Unit filename="ArchivoVentas.h" />
+		<Unit filename="Archivos.cpp" />
+		<Unit filename="Archivos.h" />
+		<Unit filename="ClienteManager.cpp" />
+		<Unit filename="ClienteManager.h" />
+		<Unit filename="Clientes.cpp" />
+		<Unit filename="Clientes.h" />
+		<Unit filename="Color.h" />
+		<Unit filename="ComisionArchivo.cpp" />
+		<Unit filename="ComisionArchivo.h" />
+		<Unit filename="ComisionxVendedor.cpp" />
+		<Unit filename="ComisionxVendedor.h" />
+		<Unit filename="DetalleManager.cpp" />
+		<Unit filename="DetalleManager.h" />
+		<Unit filename="DetalleVentas.cpp" />
+		<Unit filename="DetalleVentas.h" />
+		<Unit filename="Fecha.cpp" />
+		<Unit filename="Fecha.h" />
+		<Unit filename="MenuVentas.h" />
+		<Unit filename="Productos.cpp" />
+		<Unit filename="Productos.h" />
+		<Unit filename="ProductosManager.cpp" />
+		<Unit filename="ProductosManager.h" />
+		<Unit filename="Proveedor.cpp" />
+		<Unit filename="Proveedor.h" />
+		<Unit filename="ProveedorManager.cpp" />
+		<Unit filename="ProveedorManager.h" />
+		<Unit filename="REPORTES.cpp" />
+		<Unit filename="REPORTES.h" />
+		<Unit filename="Vendedores.cpp" />
+		<Unit filename="Vendedores.h" />
+		<Unit filename="VendedoresManager.cpp" />
+		<Unit filename="VendedoresManager.h" />
+		<Unit filename="Ventas.cpp" />
+		<Unit filename="Ventas.h" />
+		<Unit filename="VentasManager.cpp" />
+		<Unit filename="VentasManager.h" />
+		<Unit filename="main.cpp" />
+		<Unit filename="menuClientes.cpp" />
+		<Unit filename="menuClientes.h" />
+		<Unit filename="menuProductos.cpp" />
+		<Unit filename="menuProductos.h" />
+		<Unit filename="menuProveedores.cpp" />
+		<Unit filename="menuProveedores.h" />
+		<Unit filename="menuVendedores.cpp" />
+		<Unit filename="menuVendedores.h" />
+		<Unit filename="menuVentas.cpp" />
+		<Extensions>
+			<lib_finder disable_auto="1" />
+		</Extensions>
+	</Project>
+</CodeBlocks_project_file>
