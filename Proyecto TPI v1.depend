@@ -1,0 +1,259 @@
+# depslib dependency file v1.0
+1750981679 source:c:\users\celes\onedrive\escritorio\clases\proyecto tpi v1\main.cpp
+	<iostream>
+	<cstring>
+	<cstdlib>
+	<cstdio>
+	<ctime>
+	<windows.h>
+	"menuProveedores.h"
+	"menuProductos.h"
+	"menuClientes.h"
+	"menuVendedores.h"
+	"MenuVentas.h"
+	"ComisionArchivo.h"
+	"DetalleManager.h"
+	"REPORTES.h"
+	"Color.h"
+
+1750975255 source:c:\users\celes\onedrive\escritorio\clases\proyecto tpi v1\productos.cpp
+	<iostream>
+	<cstring>
+	"Productos.h"
+	"ArchivoProductos.h"
+
+1749782049 source:c:\users\celes\onedrive\escritorio\clases\proyecto tpi v1\archivoproveedores.cpp
+	<iostream>
+	"ArchivoProveedores.h"
+	<cstring>
+
+1749779991 c:\users\celes\onedrive\escritorio\clases\proyecto tpi v1\archivoproveedores.h
+	"Proveedor.h"
+	"Archivos.h"
+
+1749840239 c:\users\celes\onedrive\escritorio\clases\proyecto tpi v1\proveedor.h
+	<iostream>
+
+1749741119 c:\users\celes\onedrive\escritorio\clases\proyecto tpi v1\archivos.h
+
+1749741108 source:c:\users\celes\onedrive\escritorio\clases\proyecto tpi v1\archivos.cpp
+
+1750372075 source:c:\users\celes\onedrive\escritorio\clases\proyecto tpi v1\proveedor.cpp
+	<iostream>
+	"Proveedor.h"
+	<cstring>
+
+1750374753 source:c:\users\celes\onedrive\escritorio\clases\proyecto tpi v1\menuproveedores.cpp
+	<iostream>
+	"menuProveedores.h"
+	"ProveedorManager.h"
+
+1749767233 c:\users\celes\onedrive\escritorio\clases\proyecto tpi v1\menuproveedores.h
+
+1749842111 c:\users\celes\onedrive\escritorio\clases\proyecto tpi v1\proveedormanager.h
+
+1750374439 source:c:\users\celes\onedrive\escritorio\clases\proyecto tpi v1\proveedormanager.cpp
+	<iostream>
+	"Proveedor.h"
+	"ArchivoProveedores.h"
+	"ProveedorManager.h"
+	<string>
+
+1750975351 c:\users\celes\onedrive\escritorio\clases\proyecto tpi v1\productos.h
+	<cstring>
+
+1749843779 source:c:\users\celes\onedrive\escritorio\clases\proyecto tpi v1\archivoproductos.cpp
+	<iostream>
+	"ArchivoProductos.h"
+	<cstring>
+
+1749840172 c:\users\celes\onedrive\escritorio\clases\proyecto tpi v1\archivoproductos.h
+	"Productos.h"
+
+1750975365 source:c:\users\celes\onedrive\escritorio\clases\proyecto tpi v1\productosmanager.cpp
+	<iostream>
+	"Productos.h"
+	"ArchivoProductos.h"
+	"ProductosManager.h"
+
+1749841015 c:\users\celes\onedrive\escritorio\clases\proyecto tpi v1\productosmanager.h
+
+1750374753 source:c:\users\celes\onedrive\escritorio\clases\proyecto tpi v1\menuproductos.cpp
+	<iostream>
+	"menuProductos.h"
+	"ProductosManager.h"
+
+1749842195 c:\users\celes\onedrive\escritorio\clases\proyecto tpi v1\menuproductos.h
+
+1750369456 source:c:\users\celes\onedrive\escritorio\clases\proyecto tpi v1\clientes.cpp
+	<iostream>
+	"Clientes.h"
+	<cstring>
+
+1749865407 c:\users\celes\onedrive\escritorio\clases\proyecto tpi v1\clientes.h
+
+1749866414 source:c:\users\celes\onedrive\escritorio\clases\proyecto tpi v1\archivoclientes.cpp
+	<iostream>
+	"ArchivoClientes.h"
+	<cstring>
+
+1749865512 c:\users\celes\onedrive\escritorio\clases\proyecto tpi v1\archivoclientes.h
+	"Clientes.h"
+
+1750374753 source:c:\users\celes\onedrive\escritorio\clases\proyecto tpi v1\menuclientes.cpp
+	<iostream>
+	"menuClientes.h"
+	"ClienteManager.h"
+
+1749865749 c:\users\celes\onedrive\escritorio\clases\proyecto tpi v1\menuclientes.h
+
+1749868277 c:\users\celes\onedrive\escritorio\clases\proyecto tpi v1\clientemanager.h
+
+1749867939 source:c:\users\celes\onedrive\escritorio\clases\proyecto tpi v1\clientemanager.cpp
+	<iostream>
+	"Clientes.h"
+	"ArchivoClientes.h"
+	"ClienteManager.h"
+	<string>
+
+1750981225 source:c:\users\celes\onedrive\escritorio\clases\proyecto tpi v1\vendedores.cpp
+	"Vendedores.h"
+	<iostream>
+	<cstring>
+
+1750036779 c:\users\celes\onedrive\escritorio\clases\proyecto tpi v1\vendedores.h
+	<iostream>
+
+1750129341 source:c:\users\celes\onedrive\escritorio\clases\proyecto tpi v1\archivovendedores.cpp
+	<iostream>
+	"ArchivoVendedores.h"
+	<cstring>
+
+1750039034 c:\users\celes\onedrive\escritorio\clases\proyecto tpi v1\archivovendedores.h
+	"Vendedores.h"
+
+1750040167 source:c:\users\celes\onedrive\escritorio\clases\proyecto tpi v1\vendedoresmanager.cpp
+	"VendedoresManager.h"
+	"ArchivoVendedores.h"
+	"Vendedores.h"
+	<iostream>
+
+1750039320 c:\users\celes\onedrive\escritorio\clases\proyecto tpi v1\vendedoresmanager.h
+
+1750374753 source:c:\users\celes\onedrive\escritorio\clases\proyecto tpi v1\menuvendedores.cpp
+	<iostream>
+	"menuVendedores.h"
+	"VendedoresManager.h"
+
+1750040397 c:\users\celes\onedrive\escritorio\clases\proyecto tpi v1\menuvendedores.h
+
+1750974402 source:c:\users\celes\onedrive\escritorio\clases\proyecto tpi v1\ventas.cpp
+	<iostream>
+	"Ventas.h"
+	"DetalleVentas.h"
+	"DetalleManager.h"
+	"ArchivoVentas.h"
+	"ArchivoClientes.h"
+	"ArchivoVendedores.h"
+
+1750970913 c:\users\celes\onedrive\escritorio\clases\proyecto tpi v1\ventas.h
+	"Fecha.h"
+
+1750122573 source:c:\users\celes\onedrive\escritorio\clases\alumnos\fecha.cpp
+	"Fecha.h"
+	<iostream>
+
+1750122527 c:\users\celes\onedrive\escritorio\clases\alumnos\fecha.h
+
+1750373282 c:\users\celes\onedrive\escritorio\clases\proyecto tpi v1\fecha.h
+
+1750373952 source:c:\users\celes\onedrive\escritorio\clases\proyecto tpi v1\fecha.cpp
+	"Fecha.h"
+	<iostream>
+
+1750372785 source:c:\users\celes\onedrive\escritorio\clases\proyecto tpi v1\detalleventas.cpp
+	<iostream>
+	"DetalleVentas.h"
+	"Productos.h"
+	"ArchivoProductos.h"
+	"ArchivoVentas.h"
+	"ArchivoDetalleVentas.h"
+
+1750359817 c:\users\celes\onedrive\escritorio\clases\proyecto tpi v1\detalleventas.h
+
+1750266720 source:c:\users\celes\onedrive\escritorio\clases\proyecto tpi v1\archivodetalle.cpp
+	<iostream>
+	"ArchivoDetalleVentas.h"
+	<cstring>
+
+1750258583 c:\users\celes\onedrive\escritorio\clases\proyecto tpi v1\archivodetalleventas.h
+	"DetalleVentas.h"
+
+1750965688 source:c:\users\celes\onedrive\escritorio\clases\proyecto tpi v1\archivoventas.cpp
+	<iostream>
+	"ArchivoVentas.h"
+	<cstring>
+
+1750286007 c:\users\celes\onedrive\escritorio\clases\proyecto tpi v1\archivoventas.h
+	"Ventas.h"
+
+1750970647 source:c:\users\celes\onedrive\escritorio\clases\proyecto tpi v1\ventasmanager.cpp
+	<iostream>
+	"ArchivoVentas.h"
+	"Ventas.h"
+	<string>
+	"ArchivoDetalleVentas.h"
+	"DetalleVentas.h"
+	"ComisionxVendedor.h"
+
+1750981595 source:c:\users\celes\onedrive\escritorio\clases\proyecto tpi v1\detallemanager.cpp
+	<iostream>
+	"DetalleManager.h"
+	"ArchivoDetalleVentas.h"
+	"DetalleVentas.h"
+	"ArchivoProductos.h"
+	"Productos.h"
+	"ComisionxVendedor.h"
+	"ComisionArchivo.h"
+	<string>
+
+1750366947 c:\users\celes\onedrive\escritorio\clases\proyecto tpi v1\detallemanager.h
+
+1750296315 c:\users\celes\onedrive\escritorio\clases\proyecto tpi v1\ventasmanager.h
+
+1750374753 source:c:\users\celes\onedrive\escritorio\clases\proyecto tpi v1\menuventas.cpp
+	<iostream>
+	"MenuVentas.h"
+	"VentasManager.h"
+
+1750295255 c:\users\celes\onedrive\escritorio\clases\proyecto tpi v1\menuventas.h
+
+1750980970 source:c:\users\celes\onedrive\escritorio\clases\proyecto tpi v1\comisionxvendedor.cpp
+	"ComisionxVendedor.h"
+
+1750305310 c:\users\celes\onedrive\escritorio\clases\proyecto tpi v1\comisionxventa.h
+	"Fecha.h"
+
+1750359203 c:\users\celes\onedrive\escritorio\clases\proyecto tpi v1\comisionxvendedor.h
+	<iostream>
+	"Fecha.h"
+
+1750977956 source:c:\users\celes\onedrive\escritorio\clases\proyecto tpi v1\reportes.cpp
+	<iostream>
+	"REPORTES.h"
+	"ComisionArchivo.h"
+	"DetalleManager.h"
+
+1750361374 source:c:\users\celes\onedrive\escritorio\clases\proyecto tpi v1\comisionarchivo.cpp
+	<iostream>
+	"ComisionArchivo.h"
+	<cstring>
+
+1750361097 c:\users\celes\onedrive\escritorio\clases\proyecto tpi v1\comisionarchivo.h
+	"ComisionxVendedor.h"
+
+1750963921 c:\users\celes\onedrive\escritorio\clases\proyecto tpi v1\reportes.h
+
+1750374648 c:\users\celes\onedrive\escritorio\clases\proyecto tpi v1\color.h
+	<iostream>
+
